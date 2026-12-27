@@ -1,0 +1,14 @@
+name: DefenderLift
+version: '1.0.0'
+main: smp.defender.lift.DefenderLift
+api-version: '1.21'
+softdepend: [DefenderPower]
+description: 'Lifts with a motor, a door on every floor and a cabin in which one stands and walks'
+commands:
+  lift:
+    description: 'Lifts for admins'
+    usage: '/lift give <motor|door> [how many]. The test cabin: /lift test [height 4-100] | up | down | mode <stand|hold> | speed <1-8> | remove'
+permissions:
+  defenderlift.admin:
+    description: 'Get lift parts, change every lift, and the test cabin'
+    default: op
